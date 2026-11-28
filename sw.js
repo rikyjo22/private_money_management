@@ -1,4 +1,4 @@
-const CACHE_NAME = 'duit-static-v2';
+const CACHE_NAME = 'duit-static-v3';
 const STATIC_ASSETS = [
   './',
   './index.html',
@@ -15,7 +15,7 @@ const STATIC_ASSETS = [
   './js/profile.js',
   './js/finance-page.js',
   './js/pwa.js',
-  './icon/Duit.png',
+  './icon/Duit.jpg',
 ];
 
 self.addEventListener('install', (event) => {

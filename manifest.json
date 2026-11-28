@@ -10,9 +10,9 @@
   "lang": "id-ID",
   "icons": [
     {
-      "src": "icon/Duit.png",
+      "src": "icon/Duit.jpg",
       "sizes": "1024x1024",
-      "type": "image/png",
+      "type": "image/jpeg",
       "purpose": "any maskable"
     }
   ]
